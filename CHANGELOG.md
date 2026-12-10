@@ -1,8 +1,8 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/otel/compare/v6.0.0...v6.0.1) (2026-12-10)
+## 6.0.1 (2026-12-10)
 
+### 🎯 Core
 
-### Bug Fixes
-
-* **otel:** update semconv to v1.45.0 for otel v1.48.0 ([#127](https://github.com/roadrunner-server/otel/issues/127)) ([4faa9fe](https://github.com/roadrunner-server/otel/commit/4faa9fed1047f71f7857bc38f3840176f47178b4))
+- 🐛 **OpenTelemetry resource schema alignment**: Update `semconv` imports to `go.opentelemetry.io/otel/semconv/v1.45.0` so resource detection matches `go.opentelemetry.io/otel/sdk` `v1.48.0`. See [PR #127](https://github.com/roadrunner-server/otel/pull/127).
+- 📦 **Dependencies**: Update OpenTelemetry packages (`otel`, `otel/sdk`, `otel/trace`, exporters, and `jaeger` propagator to `v1.48.0`; `otelhttp` to `v0.73.0`), `go.temporal.io/sdk` to `v1.53.0`, `roadrunner-server/context` to `v1.4.0`, and `roadrunner-server/errors` to `v1.6.0`.
