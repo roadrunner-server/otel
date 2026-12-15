@@ -72,8 +72,8 @@ go.opentelemetry.io/otel/trace v1.48.0 h1:iHfNaHEbGEuR+KbEI9A53POz65oqZN4Et+QcRm
 go.opentelemetry.io/otel/trace v1.48.0/go.mod h1:bwi5DwkYvU0t4AhGnAkfZ4YJDQosiB0zKnba7+bxvTU=
 go.opentelemetry.io/proto/otlp v1.12.0 h1:QCPOHxzH43EdCgIvfayKyU2/2HFG9xgvE5dhI/YF1iM=
 go.opentelemetry.io/proto/otlp v1.12.0/go.mod h1:A3BYvmmDraYqR7B9xZBGvYyXw+fN4Rd7N2uoZLO2dLI=
-go.temporal.io/api v1.64.5 h1:wQh+1z6Pu+zNtdM3U3tfFlUxBResuzSrFtotu2RjWSc=
-go.temporal.io/api v1.64.5/go.mod h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM=
+go.temporal.io/api v1.64.6 h1:qW76Z34dRqS+MkIRvzLcPl2GcIhNQgaz719SzbYaO94=
+go.temporal.io/api v1.64.6/go.mod h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM=
 go.temporal.io/sdk v1.53.0 h1:Jhlp86xuTHurPGLRH9GPMerezqobdng56lCGl2Yc4ac=
 go.temporal.io/sdk v1.53.0/go.mod h1:H0KRRzQ/L5EZwtVOIsOyqq16Gm/1meYGJhzwBCZ+lkk=
 go.temporal.io/sdk/contrib/opentelemetry v0.9.0 h1:GDPLQrU/QJCnIzhSX6f3KCA8aoeEQpH214Cl30ZMVSo=
