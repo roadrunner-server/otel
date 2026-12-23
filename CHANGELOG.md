@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.2](https://github.com/roadrunner-server/otel/compare/v6.0.1...v6.0.2) (2026-12-23)
+
+
+### Miscellaneous Chores
+
+* **release:** prepare v6.0.2 release ([ffe74e4](https://github.com/roadrunner-server/otel/commit/ffe74e48b338c292a2f8eaa839d2a44ff84fc739))
+
 ## 6.0.1 (2026-12-10)
 
 ### 🎯 Core
