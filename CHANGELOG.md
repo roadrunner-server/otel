@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.0.2 (2026-12-23)
+
+### 🎯 Core
+
+- 📦 **Dependencies**: Update `google.golang.org/grpc` to `v1.86.0`, `github.com/grpc-ecosystem/grpc-gateway/v2` to `v2.35.0`, `github.com/cenkalti/backoff/v7` to `v7.1.0`, `go.opentelemetry.io/proto/otlp` to `v1.12.0`, `golang.org/x/net` to `v0.65.0`, and test dependencies.
+
 ## 6.0.1 (2026-12-10)
 
 ### 🎯 Core
