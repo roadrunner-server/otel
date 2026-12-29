@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.0.3 (2026-12-29)
+
+### 🎯 Core
+
+- 📦 **Dependencies**: Update `github.com/cenkalti/backoff/v7` to `v7.1.5` and refresh test dependencies.
+
 ## 6.0.2 (2026-12-23)
 
 ### 🎯 Core
