@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.0.3](https://github.com/roadrunner-server/otel/compare/v6.0.2...v6.0.3) (2026-12-29)
+## 6.0.3 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.3 release ([e461f19](https://github.com/roadrunner-server/otel/commit/e461f194666d88c52e7ad245c37c55e90e0f69cb))
+- 📦 **Dependencies**: Update `github.com/cenkalti/backoff/v7` to `v7.1.5` and refresh test dependencies.
 
 ## 6.0.2 (2026-12-23)
 
